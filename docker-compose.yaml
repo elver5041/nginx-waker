@@ -1,0 +1,11 @@
+services:
+  fastapi-wol:
+    build:
+      context: ./web
+    container_name: fastapi-wol
+    ports:
+      - "80:80"
+    env_file:
+      - .env
+    restart: unless-stopped
+
